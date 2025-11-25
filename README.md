@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**Dzulfikriii/Dzulfikriii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack software engineer who loves building things that work beautifully across platforms.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- **Mobile:** Flutter, Swift, Expo/React Native
+- **Web:** Next.js, React
+- **Backend:** Go
+- **Always exploring:** New tools and frameworks that solve real problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm up to
+- Building cross-platform mobile apps that feel native
+- Creating scalable web applications with modern frameworks
+- Writing clean, maintainable code that ships
+
+### 💬 Let's connect
+I'm always open to interesting projects and collaborations. Feel free to reach out!
+
+---
+
+⚡ *Turning coffee into code, one commit at a time*
